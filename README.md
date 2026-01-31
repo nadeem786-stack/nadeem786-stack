@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nadeem</h1>
-<h3 align="center">Data Analyst | Python Developer | AI & IoT Enthusiast</h3>
+<h3 align="center">Data Analyst | Python Developer | AI & IoT Enthusiast |  Automation</h3>
 
 📍 Delhi, India  
 📧 Email: **nadeemsiddique0303@gmail.com**  
